@@ -42,7 +42,7 @@
       ],
       "icon": ".github/icon.png",
       "screenshots": [
-        ".github/screenshot.png"
+        ".github/app/screenshot.png"
       ]
     },
     {
@@ -80,7 +80,7 @@
       ],
       "icon": ".github/icon.png",
       "screenshots": [
-        ".github/screenshot.png"
+        ".github/app/screenshot.png"
       ]
     },
     {
