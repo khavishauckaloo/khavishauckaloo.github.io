@@ -1,0 +1,205 @@
+{
+  "categories": [
+    {
+      "name": "Apps",
+      "types": [
+        "Productivity",
+        "Privacy",
+        "Media",
+        "Automation"
+      ]
+    },
+    {
+      "name": "Scripts",
+      "types": [
+        "Developer tools",
+        "Encryption"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "repo": "tuckbox",
+      "name": "Tuckbox",
+      "tagline": "Clipboard and snippet manager for Linux",
+      "description": "Everyone has a handful of things they retype constantly — an email signature, a\npostal address, a bank reference, a command they can never remember, an emoji\nburied three menus deep. Tuckbox keeps them in one place and puts them one\nkeystroke away.\n\nPress your shortcut anywhere on the desktop, type a few letters of what you\nwant, press Enter. It is on your clipboard, ready to paste. No digging through\nold emails or a notes file.\n\nLinux only. The picker appears over whatever application you happen to be in.",
+      "tags": [
+        "Python",
+        "GTK4",
+        "SQLite",
+        "288 tests"
+      ],
+      "category": "Apps",
+      "type": "Productivity",
+      "symbol": "clipboard",
+      "install_notes": "",
+      "downloads": [
+        {
+          "platform": "Linux",
+          "url": "https://github.com/khavishauckaloo/tuckbox/releases/latest",
+          "keep_updated": false
+        }
+      ],
+      "icon": ".github/icon.png",
+      "screenshots": [
+        ".github/screenshot.png"
+      ]
+    },
+    {
+      "repo": "memory_asst",
+      "name": "Memory Assist",
+      "tagline": "Record what you do on your computer and replay it",
+      "description": "Record what you do on your computer — clicks, typing, scrolling, and the pauses in between — then replay it once, a hundred times, or on a schedule.\n\nIt is for the routine you repeat every morning: the same forms, the same file shuffling, the same five minutes of clicking. Press record, do it once normally, press stop.\n\nIt also writes a plain-English log of every step, so you can open it up and rename, correct or rearrange things instead of re-recording from scratch.\n\nIt records your own input, on your own machine, only while you have started a recording, and shows a countdown and a visible indicator throughout.",
+      "tags": [
+        "Python",
+        "pynput",
+        "OpenCV",
+        "Pillow",
+        "2,418 tests"
+      ],
+      "category": "Apps",
+      "type": "Automation",
+      "symbol": "clock",
+      "install_notes": "",
+      "downloads": [
+        {
+          "platform": "Windows",
+          "url": "https://github.com/khavishauckaloo/memory_asst/releases/latest",
+          "keep_updated": false
+        },
+        {
+          "platform": "macOS",
+          "url": "https://github.com/khavishauckaloo/memory_asst/releases/latest",
+          "keep_updated": false
+        },
+        {
+          "platform": "Linux",
+          "url": "https://github.com/khavishauckaloo/memory_asst/releases/latest",
+          "keep_updated": false
+        }
+      ],
+      "icon": ".github/icon.png",
+      "screenshots": [
+        ".github/screenshot.png"
+      ]
+    },
+    {
+      "repo": "quietude",
+      "name": "Quietude",
+      "tagline": "Offline voice assistant for Linux",
+      "description": "A voice assistant that never sends anything to anyone. It listens, answers out\nloud, and recognises your face — all with models that sit on your own hard\ndrive.\n\nMost assistants record your voice and ship it to a company's servers. This one\nhas no servers to ship to. Nothing you say leaves the machine. You give it a\nname the first time you run it, and that is what it answers to from then on.\n\nLinux only. It opens in its own window like any other desktop program.",
+      "tags": [
+        "Python",
+        "Flask",
+        "Vue 3",
+        "Electron",
+        "OpenCV"
+      ],
+      "category": "Apps",
+      "type": "Privacy",
+      "symbol": "mic",
+      "install_notes": "",
+      "downloads": [
+        {
+          "platform": "Linux",
+          "url": "https://github.com/khavishauckaloo/quietude/releases/latest",
+          "keep_updated": false
+        }
+      ],
+      "icon": ".github/icon.png",
+      "screenshots": []
+    },
+    {
+      "repo": "quenchkey",
+      "name": "Quenchkey",
+      "tagline": "Encrypted vaults that expire",
+      "description": "You send someone a file meaning them to see it this week, not forever. Once it\nhas gone you cannot take it back — it is on their laptop, their phone, their\nbackup, and the copy they forwarded to someone else.\n\nQuenchkey does not try to delete the file, because nothing can. It encrypts the\nfile and deletes **the key** instead, on a schedule you choose. After that the\nfile still exists everywhere it ended up, and is unreadable to everyone,\nincluding you.\n\nLinux, with a window for creating and managing vaults.",
+      "tags": [
+        "Python",
+        "PyQt5",
+        "Cryptography",
+        "617 tests"
+      ],
+      "category": "Apps",
+      "type": "Privacy",
+      "symbol": "lock",
+      "install_notes": "",
+      "downloads": [
+        {
+          "platform": "Linux",
+          "url": "https://github.com/khavishauckaloo/quenchkey/releases/latest",
+          "keep_updated": false
+        }
+      ],
+      "icon": ".github/icon.png",
+      "screenshots": []
+    },
+    {
+      "repo": "camaloop",
+      "name": "Camaloop",
+      "tagline": "Live webcam effects as a virtual camera",
+      "description": "Your webcam, edited while it runs, published as a second camera that video\ncalls, browsers and recorders can select like any other.\n\nBlur or replace your background, hide faces, add effects, or just fix the\nlighting — then pick \"Camaloop\" instead of your real webcam in Zoom, Meet, OBS\nor a browser.\n\nLinux only, and really only tested on Ubuntu. Publishing the virtual camera\nneeds a kernel module called v4l2loopback; without it you can still preview\nevery effect, take photos and record video, but other programs will not see the\nresult.",
+      "tags": [
+        "Python",
+        "PyQt5",
+        "OpenCV",
+        "Video4Linux",
+        "32 effects, 219 tests"
+      ],
+      "category": "Apps",
+      "type": "Media",
+      "symbol": "camera",
+      "install_notes": "",
+      "downloads": [
+        {
+          "platform": "Linux",
+          "url": "https://github.com/khavishauckaloo/camaloop/releases/latest",
+          "keep_updated": false
+        }
+      ],
+      "icon": ".github/icon.png",
+      "screenshots": []
+    },
+    {
+      "repo": "venvyard",
+      "name": "venvyard",
+      "tagline": "Every Python virtual environment, in one place",
+      "description": "Python virtual environments pile up. One per project, one per tutorial, one\nfrom 2023 you can no longer identify. They scatter across the disk, you cannot\nremember what is in them, they quietly eat gigabytes, and renaming a folder\nsilently breaks one.\n\nvenvyard keeps every environment in a single folder and gives you one command\nto create, find, inspect, copy, rename, repair and clean them up.\n\nA command-line tool for Linux. There is no index to fall out of sync, because\nthe folder listing is the registry.",
+      "tags": [
+        "Python",
+        "CLI",
+        "Bash"
+      ],
+      "category": "Scripts",
+      "type": "Developer tools",
+      "symbol": "box",
+      "install_notes": "",
+      "downloads": [
+        {
+          "platform": "Linux",
+          "url": "https://github.com/khavishauckaloo/venvyard/releases/latest",
+          "keep_updated": false
+        }
+      ],
+      "icon": ".github/icon.png",
+      "screenshots": []
+    },
+    {
+      "repo": "stegtexthider",
+      "name": "stegtexthider",
+      "tagline": "Hide a message inside ordinary text",
+      "description": "Hide a secret message inside ordinary-looking text, using characters that do\nnot show up on screen. The text reads normally; the message is encrypted with a\npassword before it is hidden.\n\nEven if somebody suspects something is there and manages to pull the invisible\ncharacters out, what they get is encrypted gibberish without the password.\n\nUse it from the terminal, or import it into your own Python code in two lines.",
+      "tags": [
+        "Python",
+        "Cryptography"
+      ],
+      "category": "Scripts",
+      "type": "Encryption",
+      "symbol": "eye-off",
+      "install_notes": "No packaged release yet, but the source is on GitHub.",
+      "downloads": [],
+      "icon": ".github/icon.png",
+      "screenshots": []
+    }
+  ]
+}
