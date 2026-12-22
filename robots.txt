@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khavishauckaloo.github.io/sitemap-pages.xml
+Sitemap: https://khavishauckaloo.github.io/sitemap.xml
