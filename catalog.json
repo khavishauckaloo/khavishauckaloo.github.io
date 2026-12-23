@@ -187,19 +187,31 @@
     {
       "repo": "stegtexthider",
       "name": "stegtexthider",
-      "tagline": "Hide a message inside ordinary text",
-      "description": "Hide a secret message inside ordinary-looking text, using characters that do\nnot show up on screen. The text reads normally; the message is encrypted with a\npassword before it is hidden.\n\nEven if somebody suspects something is there and manages to pull the invisible\ncharacters out, what they get is encrypted gibberish without the password.\n\nUse it from the terminal, or import it into your own Python code in two lines.",
+      "tagline": "Hide a password-protected message inside ordinary text",
+      "description": "Hide a secret message inside ordinary-looking text, using characters that do not show up on screen. The message is encrypted with a password before it is hidden.\n\nUse it in your browser, from the terminal, or from your own Python code. It can also find and remove invisible characters in files.",
       "tags": [
         "Python",
-        "Cryptography"
+        "Cryptography",
+        "PyPI",
+        "131 tests"
       ],
       "category": "Scripts",
       "type": "Encryption",
       "symbol": "eye-off",
-      "install_notes": "No packaged release yet, but the source is on GitHub.",
-      "downloads": [],
+      "install_notes": "Install with: pip install stegtexthider",
+      "downloads": [
+        {
+          "platform": "Linux",
+          "url": "https://github.com/khavishauckaloo/stegtexthider/releases/download/v0.3.0/stegtexthider-0.3.0.tar.gz",
+          "keep_updated": true
+        }
+      ],
       "icon": ".github/icon.png",
-      "screenshots": []
+      "screenshots": [
+        ".github/app/hide.png",
+        ".github/app/reveal.png",
+        ".github/app/check.png"
+      ]
     },
     {
       "repo": "pagesmith",
