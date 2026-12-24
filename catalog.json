@@ -22,12 +22,11 @@
       "repo": "tuckbox",
       "name": "Tuckbox",
       "tagline": "Clipboard and snippet manager for Linux",
-      "description": "Everyone has a handful of things they retype constantly — an email signature, a\npostal address, a bank reference, a command they can never remember, an emoji\nburied three menus deep. Tuckbox keeps them in one place and puts them one\nkeystroke away.\n\nPress your shortcut anywhere on the desktop, type a few letters of what you\nwant, press Enter. It is on your clipboard, ready to paste. No digging through\nold emails or a notes file.\n\nLinux only. The picker appears over whatever application you happen to be in.",
+      "description": "Everyone has a handful of things they retype constantly — an email signature, a\npostal address, a bank reference, a command they can never remember, an emoji\nburied three menus deep. Tuckbox keeps them in one place and puts them one\nkeystroke away.\n\nPress your shortcut anywhere on the desktop, type a few letters of what you\nwant, press Enter. It is on your clipboard, ready to paste. No digging through\nold emails or a notes file.\n\nMade for Linux. The picker appears over whatever application you happen to be in.",
       "tags": [
         "Python",
         "GTK4",
-        "SQLite",
-        "288 tests"
+        "SQLite"
       ],
       "category": "Apps",
       "type": "Productivity",
@@ -84,32 +83,6 @@
       ]
     },
     {
-      "repo": "quietude",
-      "name": "Quietude",
-      "tagline": "Offline voice assistant for Linux",
-      "description": "A voice assistant that never sends anything to anyone. It listens, answers out\nloud, and recognises your face — all with models that sit on your own hard\ndrive.\n\nMost assistants record your voice and ship it to a company's servers. This one\nhas no servers to ship to. Nothing you say leaves the machine. You give it a\nname the first time you run it, and that is what it answers to from then on.\n\nLinux only. It opens in its own window like any other desktop program.",
-      "tags": [
-        "Python",
-        "Flask",
-        "Vue 3",
-        "Electron",
-        "OpenCV"
-      ],
-      "category": "Apps",
-      "type": "Privacy",
-      "symbol": "mic",
-      "install_notes": "",
-      "downloads": [
-        {
-          "platform": "Linux",
-          "url": "https://github.com/khavishauckaloo/quietude/releases/latest",
-          "keep_updated": false
-        }
-      ],
-      "icon": ".github/icon.png",
-      "screenshots": []
-    },
-    {
       "repo": "camaloop",
       "name": "Camaloop",
       "tagline": "Live webcam effects as a virtual camera",
@@ -119,7 +92,7 @@
         "PyQt5",
         "OpenCV",
         "Video4Linux",
-        "32 effects, 219 tests"
+        "32 effects, 355 tests"
       ],
       "category": "Apps",
       "type": "Media",
@@ -133,7 +106,15 @@
         }
       ],
       "icon": ".github/icon.png",
-      "screenshots": []
+      "screenshots": [
+        ".github/app/studio.png",
+        ".github/app/effects.png",
+        ".github/app/virtual-cameras.png",
+        ".github/app/documentation.png",
+        ".github/app/settings.png",
+        ".github/app/activity.png",
+        ".github/app/uninstall.png"
+      ]
     },
     {
       "repo": "venvyard",
