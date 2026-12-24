@@ -1,4 +1,14 @@
-# khavishauckaloo.github.io
+<p align="center">
+  <img src="favicon-192.png" width="128" alt="khavishauckaloo.github.io icon">
+</p>
+
+<h1 align="center">khavishauckaloo.github.io</h1>
+
+<p align="center"><i>My portfolio and app store.</i></p>
+
+<p align="center">
+  <a href="https://github.com/khavishauckaloo/khavishauckaloo.github.io/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
+</p>
 
 My developer portfolio and app store for my GitHub projects: search, filter, browse screenshots and download.
 
@@ -7,7 +17,9 @@ My developer portfolio and app store for my GitHub projects: search, filter, bro
 The Projects section is managed with **[Pagesmith](https://github.com/khavishauckaloo/pagesmith)**, my own
 desktop app.
 
-![Home page](screenshots/homepage-dark.webp)
+<p align="center">
+  <img src="screenshots/homepage-dark.webp" alt="Home page">
+</p>
 
 | Projects | Search |
 | :---: | :---: |
