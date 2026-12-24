@@ -110,31 +110,6 @@
       "screenshots": []
     },
     {
-      "repo": "quenchkey",
-      "name": "Quenchkey",
-      "tagline": "Encrypted vaults that expire",
-      "description": "You send someone a file meaning them to see it this week, not forever. Once it\nhas gone you cannot take it back — it is on their laptop, their phone, their\nbackup, and the copy they forwarded to someone else.\n\nQuenchkey does not try to delete the file, because nothing can. It encrypts the\nfile and deletes **the key** instead, on a schedule you choose. After that the\nfile still exists everywhere it ended up, and is unreadable to everyone,\nincluding you.\n\nLinux, with a window for creating and managing vaults.",
-      "tags": [
-        "Python",
-        "PyQt5",
-        "Cryptography",
-        "617 tests"
-      ],
-      "category": "Apps",
-      "type": "Privacy",
-      "symbol": "lock",
-      "install_notes": "",
-      "downloads": [
-        {
-          "platform": "Linux",
-          "url": "https://github.com/khavishauckaloo/quenchkey/releases/latest",
-          "keep_updated": false
-        }
-      ],
-      "icon": ".github/icon.png",
-      "screenshots": []
-    },
-    {
       "repo": "camaloop",
       "name": "Camaloop",
       "tagline": "Live webcam effects as a virtual camera",
