@@ -45,44 +45,6 @@
       ]
     },
     {
-      "repo": "memory_asst",
-      "name": "Memory Assist",
-      "tagline": "Record what you do on your computer and replay it",
-      "description": "Record what you do on your computer — clicks, typing, scrolling, and the pauses in between — then replay it once, a hundred times, or on a schedule.\n\nIt is for the routine you repeat every morning: the same forms, the same file shuffling, the same five minutes of clicking. Press record, do it once normally, press stop.\n\nIt also writes a plain-English log of every step, so you can open it up and rename, correct or rearrange things instead of re-recording from scratch.\n\nIt records your own input, on your own machine, only while you have started a recording, and shows a countdown and a visible indicator throughout.",
-      "tags": [
-        "Python",
-        "pynput",
-        "OpenCV",
-        "Pillow",
-        "2,418 tests"
-      ],
-      "category": "Apps",
-      "type": "Automation",
-      "symbol": "clock",
-      "install_notes": "",
-      "downloads": [
-        {
-          "platform": "Windows",
-          "url": "https://github.com/khavishauckaloo/memory_asst/releases/latest",
-          "keep_updated": false
-        },
-        {
-          "platform": "macOS",
-          "url": "https://github.com/khavishauckaloo/memory_asst/releases/latest",
-          "keep_updated": false
-        },
-        {
-          "platform": "Linux",
-          "url": "https://github.com/khavishauckaloo/memory_asst/releases/latest",
-          "keep_updated": false
-        }
-      ],
-      "icon": ".github/icon.png",
-      "screenshots": [
-        ".github/app/screenshot.png"
-      ]
-    },
-    {
       "repo": "camaloop",
       "name": "Camaloop",
       "tagline": "Live webcam effects as a virtual camera",
