@@ -6,7 +6,8 @@
         "Productivity",
         "Privacy",
         "Media",
-        "Automation"
+        "Automation",
+        "Security"
       ]
     },
     {
@@ -223,6 +224,42 @@
       "icon": "",
       "screenshots": [
         ".github/app/rebootlens-terminal.png"
+      ]
+    },
+    {
+      "repo": "nosysnooper",
+      "name": "NosySnooper",
+      "tagline": "Catches the nosy ones",
+      "description": "I built NosySnooper to watch over my laptop while I am away from it. If someone touches it, it keeps a record and can take pictures, sound an alarm and alert my phone.\n\nIt runs on Ubuntu with GNOME, and the Android app is optional.",
+      "tags": [
+        "Rust",
+        "Tauri",
+        "React",
+        "Java"
+      ],
+      "category": "Apps",
+      "type": "Privacy",
+      "symbol": "eye-off",
+      "install_notes": "The Android app is on the same release page.",
+      "downloads": [
+        {
+          "platform": "Linux",
+          "url": "https://github.com/khavishauckaloo/nosysnooper/releases/download/v1.0.0/nosysnooper_1.0.0_amd64.deb",
+          "keep_updated": true
+        }
+      ],
+      "icon": ".github/icon.png",
+      "screenshots": [
+        ".github/app/overview.png",
+        ".github/app/evidence.png",
+        ".github/app/incidents.png",
+        ".github/app/summary.png",
+        ".github/app/ports.png",
+        ".github/app/simulate.png",
+        ".github/app/overview-2.png",
+        ".github/app/summary-2.png",
+        ".github/app/incidents-2.png",
+        ".github/app/ports-2.png"
       ]
     }
   ]
