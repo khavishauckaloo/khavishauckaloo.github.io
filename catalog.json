@@ -230,7 +230,7 @@
       "repo": "nosysnooper",
       "name": "NosySnooper",
       "tagline": "Catches the nosy ones",
-      "description": "I built NosySnooper to watch over my laptop while I am away from it. If someone touches it, it keeps a record and can take pictures, sound an alarm and alert my phone.\n\nIt runs on Ubuntu with GNOME, and the Android app is optional.",
+      "description": "I built NosySnooper to watch over my laptop while I am away from it. If someone touches it, it keeps a record and can take pictures, sound an alarm and alert my phone.\n\nThe Android app can guard the phone too. If someone moves it, unplugs it or presses a button, the alarm goes off and the front camera takes pictures.\n\nIt runs on Ubuntu with GNOME and on Windows 10 and 11. The Android app is optional.",
       "tags": [
         "Rust",
         "Tauri",
@@ -246,20 +246,23 @@
           "platform": "Linux",
           "url": "https://github.com/khavishauckaloo/nosysnooper/releases/download/v1.0.0/nosysnooper_1.0.0_amd64.deb",
           "keep_updated": true
+        },
+        {
+          "platform": "Windows",
+          "url": "https://github.com/khavishauckaloo/nosysnooper/releases/download/v1.0.0/NosySnooper-1.0.0-setup.exe",
+          "keep_updated": true
         }
       ],
       "icon": ".github/icon.png",
       "screenshots": [
-        ".github/app/overview.png",
-        ".github/app/evidence.png",
-        ".github/app/incidents.png",
-        ".github/app/summary.png",
-        ".github/app/ports.png",
-        ".github/app/simulate.png",
-        ".github/app/overview-2.png",
-        ".github/app/summary-2.png",
-        ".github/app/incidents-2.png",
-        ".github/app/ports-2.png"
+        ".github/app/overview-3.png",
+        ".github/app/phone-incidents.png",
+        ".github/app/incidents-3.png",
+        ".github/app/evidence-2.png",
+        ".github/app/summary-3.png",
+        ".github/app/devices.png",
+        ".github/app/ports-3.png",
+        ".github/app/simulate-2.png"
       ]
     }
   ]
