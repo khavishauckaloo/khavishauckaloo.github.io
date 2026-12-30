@@ -264,6 +264,39 @@
         ".github/app/ports-3.png",
         ".github/app/simulate-2.png"
       ]
+    },
+    {
+      "repo": "slash-terminal",
+      "name": "Slash Terminal",
+      "tagline": "One look. Your shell. Nothing to set up.",
+      "description": "A terminal should open, run your shell and stay out of the way.\n\nSlash Terminal does that, with one dark look and no settings to go through. It\nhas tabs, up to four panes, a command palette, and search across everything you\nhave open. When a command fails it shows the exit code and how long it took, and\nyour tabs come back the next time you open it.\n\nMade for Linux, and tested on Ubuntu. It uses your own shell, whether that is\nbash, fish or zsh.",
+      "tags": [
+        "Python",
+        "GTK4",
+        "libadwaita",
+        "VTE"
+      ],
+      "category": "Apps",
+      "type": "Productivity",
+      "symbol": "terminal",
+      "install_notes": "Tested on Ubuntu 26.04. Install with: sudo apt install ./slash-terminal_all.deb",
+      "downloads": [
+        {
+          "platform": "Linux",
+          "url": "https://github.com/khavishauckaloo/slash-terminal/releases/latest/download/slash-terminal_all.deb",
+          "keep_updated": false
+        }
+      ],
+      "icon": ".github/icon.png",
+      "screenshots": [
+        ".github/app/panes.png",
+        ".github/app/palette.png",
+        ".github/app/find.png",
+        ".github/app/failed.png",
+        ".github/app/history.png",
+        ".github/app/tabs.png",
+        ".github/app/menu.png"
+      ]
     }
   ]
 }
