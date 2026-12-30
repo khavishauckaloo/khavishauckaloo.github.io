@@ -297,6 +297,39 @@
         ".github/app/tabs.png",
         ".github/app/menu.png"
       ]
+    },
+    {
+      "repo": "slash-hint",
+      "name": "Slash Hint",
+      "tagline": "Your shell, a few keys ahead.",
+      "description": "You should not have to type a command you have typed before.\n\nSlash Hint shows the rest of a command in grey while you type, and lists what\ncan come next when you press Tab: branches after git switch, hosts after ssh,\nonly folders after cd. A typo such as gti stauts is put right with one key. It\nlearns from what you run, and all of that stays on your computer.\n\nMade for Linux, and tested on Ubuntu. It works in fish, zsh and bash, in any\nterminal, and goes well with Slash Terminal.",
+      "tags": [
+        "Rust",
+        "fish",
+        "zsh",
+        "bash",
+        "SQLite"
+      ],
+      "category": "Apps",
+      "type": "Productivity",
+      "symbol": "terminal",
+      "install_notes": "Tested on Ubuntu 26.04. Install with: sudo apt install ./slash-hint_amd64.deb, then run: slash-hint setup",
+      "downloads": [
+        {
+          "platform": "Linux",
+          "url": "https://github.com/khavishauckaloo/slash-hint/releases/latest/download/slash-hint_amd64.deb",
+          "keep_updated": false
+        }
+      ],
+      "icon": ".github/icon.png",
+      "screenshots": [
+        ".github/app/popup.png",
+        ".github/app/inline.png",
+        ".github/app/typo.png",
+        ".github/app/branches.png",
+        ".github/app/files.png",
+        ".github/app/explain.png"
+      ]
     }
   ]
 }
