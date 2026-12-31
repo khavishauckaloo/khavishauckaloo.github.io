@@ -316,11 +316,16 @@
       "category": "Apps",
       "type": "Productivity",
       "symbol": "terminal",
-      "install_notes": "Tested on Ubuntu 26.04. Install with: sudo apt install ./slash-hint_amd64.deb, then run: slash-hint setup",
+      "install_notes": "Tested on Ubuntu 26.04. Download amd64 for Intel and AMD computers, or arm64 for 64-bit ARM. Then run: sudo apt install ./slash-hint_*.deb and slash-hint setup",
       "downloads": [
         {
           "platform": "Linux",
           "url": "https://github.com/khavishauckaloo/slash-hint/releases/latest/download/slash-hint_amd64.deb",
+          "keep_updated": false
+        },
+        {
+          "platform": "Linux",
+          "url": "https://github.com/khavishauckaloo/slash-hint/releases/latest/download/slash-hint_arm64.deb",
           "keep_updated": false
         }
       ],
