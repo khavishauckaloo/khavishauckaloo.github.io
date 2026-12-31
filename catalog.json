@@ -343,6 +343,39 @@
         ".github/app/files.png",
         ".github/app/explain.png"
       ]
+    },
+    {
+      "repo": "slash-files",
+      "name": "Slash Files",
+      "tagline": "One look. All your files. Nothing in the way.",
+      "description": "A file manager should show your files, do what you ask and let you take it back.\n\nSlash Files does that, with one dark look. It has tabs, a split view, search\ninside files, your own tags, a preview panel and a terminal under the files.\nCopy, move, rename and trash can all be undone, and it opens phones, servers and\nUSB drives.\n\nMade for Linux, and tested on Ubuntu.",
+      "tags": [
+        "Rust",
+        "GTK4",
+        "libadwaita",
+        "UDisks2"
+      ],
+      "category": "Apps",
+      "type": "Productivity",
+      "symbol": "folder",
+      "install_notes": "Tested on Ubuntu 26.04. Install with: sudo apt install ./slash-files_amd64.deb",
+      "downloads": [
+        {
+          "platform": "Linux",
+          "url": "https://github.com/khavishauckaloo/slash-files/releases/latest/download/slash-files_amd64.deb",
+          "keep_updated": false
+        }
+      ],
+      "icon": ".github/icon.png",
+      "screenshots": [
+        ".github/app/preview.png",
+        ".github/app/tags.png",
+        ".github/app/split.png",
+        ".github/app/search.png",
+        ".github/app/rename.png",
+        ".github/app/palette.png",
+        ".github/app/properties.png"
+      ]
     }
   ]
 }
