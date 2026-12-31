@@ -269,7 +269,7 @@
       "repo": "slash-terminal",
       "name": "Slash Terminal",
       "tagline": "One look. Your shell. Nothing to set up.",
-      "description": "A terminal should open, run your shell and stay out of the way.\n\nSlash Terminal does that, with one dark look and no settings to go through. It\nhas tabs, up to four panes, a command palette, and search across everything you\nhave open. When a command fails it shows the exit code and how long it took, and\nyour tabs come back the next time you open it.\n\nMade for Linux, and tested on Ubuntu. It uses your own shell, whether that is\nbash, fish or zsh.",
+      "description": "A terminal should open, run your shell and stay out of the way.\n\nSlash Terminal does that, with one dark look and no settings to go through. It\nhas tabs, up to four panes, a command palette, and search across everything you\nhave open. When a command fails it shows the exit code and how long it took, and\nyour tabs come back the next time you open it.\n\nMade for Linux, and tested on Ubuntu. It uses your own shell, whether that is\nbash, fish or zsh, and you can pick another one from the menu.",
       "tags": [
         "Rust",
         "GTK4",
@@ -295,7 +295,10 @@
         ".github/app/failed.png",
         ".github/app/history.png",
         ".github/app/tabs.png",
-        ".github/app/menu.png"
+        ".github/app/menu.png",
+        ".github/app/shell.png",
+        ".github/app/shell-login.png",
+        ".github/app/mainmenu.png"
       ]
     },
     {
