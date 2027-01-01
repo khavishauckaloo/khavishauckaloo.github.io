@@ -271,10 +271,10 @@
       ]
     },
     {
-      "repo": "slash-terminal",
-      "name": "Slash Terminal",
+      "repo": "xorez-terminal",
+      "name": "Xorez Terminal",
       "tagline": "One look. Your shell. Nothing to set up.",
-      "description": "A terminal should open, run your shell and stay out of the way.\n\nSlash Terminal does that, with one dark look and no settings to go through. It\nhas tabs, up to four panes, a command palette, and search across everything you\nhave open. When a command fails it shows the exit code and how long it took, and\nyour tabs come back the next time you open it.\n\nMade for Linux, and tested on Ubuntu. It uses your own shell, whether that is\nbash, fish or zsh, and you can pick another one from the menu.",
+      "description": "A terminal should open, run your shell and stay out of the way.\n\nXorez Terminal does that, with one dark look and no settings to go through. It\nhas tabs, up to four panes, a command palette, and search across everything you\nhave open. When a command fails it shows the exit code and how long it took, and\nyour tabs come back the next time you open it.\n\nMade for Linux, and tested on Ubuntu. It uses your own shell, whether that is\nbash, fish or zsh, and you can pick another one from the menu.\n\nPart of Xorez. Built by Khavish Auckaloo.",
       "tags": [
         "Rust",
         "GTK4",
@@ -284,16 +284,16 @@
       "category": "Apps",
       "type": "Productivity",
       "symbol": "terminal",
-      "install_notes": "Tested on Ubuntu 26.04. Install with: sudo apt install ./slash-terminal_amd64.deb (Intel and AMD) or ./slash-terminal_arm64.deb (ARM)",
+      "install_notes": "Tested on Ubuntu 26.04. Install with: sudo apt install ./xorez-terminal_amd64.deb (Intel and AMD) or ./xorez-terminal_arm64.deb (ARM)",
       "downloads": [
         {
           "platform": "Linux",
-          "url": "https://github.com/khavishauckaloo/slash-terminal/releases/latest/download/slash-terminal_amd64.deb",
+          "url": "https://github.com/khavishauckaloo/xorez-terminal/releases/latest/download/xorez-terminal_amd64.deb",
           "keep_updated": false
         },
         {
           "platform": "Linux",
-          "url": "https://github.com/khavishauckaloo/slash-terminal/releases/latest/download/slash-terminal_arm64.deb",
+          "url": "https://github.com/khavishauckaloo/xorez-terminal/releases/latest/download/xorez-terminal_arm64.deb",
           "keep_updated": false
         }
       ],
@@ -312,10 +312,10 @@
       ]
     },
     {
-      "repo": "slash-hint",
-      "name": "Slash Hint",
+      "repo": "xorez-hint",
+      "name": "Xorez Hint",
       "tagline": "Your shell, a few keys ahead.",
-      "description": "You should not have to type a command you have typed before.\n\nSlash Hint shows the rest of a command in grey while you type, and lists what\ncan come next when you press Tab: branches after git switch, hosts after ssh,\nonly folders after cd. A typo such as gti stauts is put right with one key. It\nlearns from what you run, and all of that stays on your computer.\n\nMade for Linux, and tested on Ubuntu. It works in fish, zsh and bash, in any\nterminal, and goes well with Slash Terminal.",
+      "description": "You should not have to type a command you have typed before.\n\nXorez Hint shows the rest of a command in grey while you type, and lists what\ncan come next when you press Tab: branches after git switch, hosts after ssh,\nonly folders after cd. A typo such as gti stauts is put right with one key. It\nlearns from what you run, and all of that stays on your computer.\n\nMade for Linux, and tested on Ubuntu. It works in fish, zsh and bash, in any\nterminal, and goes well with Xorez Terminal.\n\nPart of Xorez. Built by Khavish Auckaloo.",
       "tags": [
         "Rust",
         "fish",
@@ -326,16 +326,16 @@
       "category": "Apps",
       "type": "Productivity",
       "symbol": "terminal",
-      "install_notes": "Tested on Ubuntu 26.04. Download amd64 for Intel and AMD computers, or arm64 for 64-bit ARM. Then run: sudo apt install ./slash-hint_*.deb and slash-hint setup",
+      "install_notes": "Tested on Ubuntu 26.04. Download amd64 for Intel and AMD computers, or arm64 for 64-bit ARM. Then run: sudo apt install ./xorez-hint_*.deb and xorez-hint setup",
       "downloads": [
         {
           "platform": "Linux",
-          "url": "https://github.com/khavishauckaloo/slash-hint/releases/latest/download/slash-hint_amd64.deb",
+          "url": "https://github.com/khavishauckaloo/xorez-hint/releases/latest/download/xorez-hint_amd64.deb",
           "keep_updated": false
         },
         {
           "platform": "Linux",
-          "url": "https://github.com/khavishauckaloo/slash-hint/releases/latest/download/slash-hint_arm64.deb",
+          "url": "https://github.com/khavishauckaloo/xorez-hint/releases/latest/download/xorez-hint_arm64.deb",
           "keep_updated": false
         }
       ],
@@ -350,10 +350,10 @@
       ]
     },
     {
-      "repo": "slash-files",
-      "name": "Slash Files",
+      "repo": "xorez-files",
+      "name": "Xorez Files",
       "tagline": "One look. All your files. Nothing in the way.",
-      "description": "A file manager should show your files, do what you ask and let you take it back.\n\nSlash Files does that, with one dark look. It has tabs, a split view, search\ninside files, your own tags, a preview panel and a terminal under the files.\nCopy, move, rename and trash can all be undone, and it opens phones, servers and\nUSB drives.\n\nMade for Linux, and tested on Ubuntu.",
+      "description": "A file manager should show your files, do what you ask and let you take it back.\n\nXorez Files does that, with one dark look. It has tabs, a split view, search\ninside files, your own tags, a preview panel and a terminal under the files.\nCopy, move, rename and trash can all be undone, and it opens phones, servers and\nUSB drives.\n\nMade for Linux, and tested on Ubuntu.\n\nPart of Xorez. Built by Khavish Auckaloo.",
       "tags": [
         "Rust",
         "GTK4",
@@ -363,11 +363,11 @@
       "category": "Apps",
       "type": "Productivity",
       "symbol": "folder",
-      "install_notes": "Tested on Ubuntu 26.04. Install with: sudo apt install ./slash-files_amd64.deb",
+      "install_notes": "Tested on Ubuntu 26.04. Install with: sudo apt install ./xorez-files_amd64.deb",
       "downloads": [
         {
           "platform": "Linux",
-          "url": "https://github.com/khavishauckaloo/slash-files/releases/latest/download/slash-files_amd64.deb",
+          "url": "https://github.com/khavishauckaloo/xorez-files/releases/latest/download/xorez-files_amd64.deb",
           "keep_updated": false
         }
       ],
