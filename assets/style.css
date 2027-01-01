@@ -117,7 +117,8 @@ body{background:var(--bg)}h1,h2,h3{color:#fff}.sun,.moon{display:none}
 .term-gif{width:100%;max-width:440px;height:auto}@media(min-width:60rem){.hero{grid-template-columns:1.1fr 1fr}}
 .dldrop{max-width:100%}.dldrop[open]{flex-basis:100%}.dldrop summary{list-style:none;cursor:pointer}.dldrop summary::-webkit-details-marker{display:none}
 .dlmenu{margin-top:.5rem;width:max-content;min-width:min(16rem,100%);max-width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.4rem}
-.dlmenu b{display:block;padding:.5rem .7rem .2rem;font-size:.75rem;text-transform:uppercase;color:var(--mut)}
+.dlmenu b{display:flex;align-items:center;gap:.45rem;padding:.5rem .7rem .2rem;font-size:.75rem;text-transform:uppercase;color:var(--mut)}
+.dlmenu b .i{width:1.25em;height:1.25em;margin:0}
 .dlmenu a{display:flex;justify-content:space-between;gap:1.2rem;padding:.45rem .7rem;border-radius:6px;color:var(--fg);text-decoration:none;overflow-wrap:anywhere}.dlmenu a:hover,.dlmenu a:focus{background:var(--ac2)}.dlmenu small{color:var(--mut);white-space:nowrap}
 dialog#s[open]{display:flex;flex-direction:column;max-height:calc(100vh - 12vh);max-height:calc(100dvh - 12vh)}
 #s #l{flex:1;min-height:0}
@@ -133,3 +134,9 @@ dialog#s[open]{display:flex;flex-direction:column;max-height:calc(100vh - 12vh);
 .gcount{margin:.5rem 0 0;text-align:center;color:var(--mut);font-size:.8rem}
 .dldrop summary .i{margin-right:.35rem}
 .dls{margin-bottom:.8rem}
+/* Projects without a picture get the same tile as the app icons */
+.ib{vertical-align:top}
+.ib:not(:has(.ai)){background:#1e1e1e;border:2px solid #e5e7eb;--gem:#c45cff}
+.ib.big:not(:has(.ai)){border-width:3px}
+.ib:not(:has(.ai)) .i,#l .ib.sm:not(:has(.ai)){color:#e5e7eb}
+.card .ib:not(:has(.ai)) .i,.ph .ib:not(:has(.ai)) .i{width:1.4em;height:1.4em}
