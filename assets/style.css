@@ -140,3 +140,13 @@ dialog#s[open]{display:flex;flex-direction:column;max-height:calc(100vh - 12vh);
 .ib.big:not(:has(.ai)){border-width:3px}
 .ib:not(:has(.ai)) .i,#l .ib.sm:not(:has(.ai)){color:#e5e7eb}
 .card .ib:not(:has(.ai)) .i,.ph .ib:not(:has(.ai)) .i{width:1.4em;height:1.4em}
+
+/* Amethyst, as in the Xorez apps. */
+:root{--ac:#c45cff;--ac2:rgba(196,92,255,.14);--line:rgba(196,92,255,.28);--on:#fff;--sh:0 8px 26px rgba(196,92,255,.22)}
+body{background:radial-gradient(60rem 30rem at 100% -10%,rgba(196,92,255,.11),transparent 70%) fixed,var(--bg)}
+a{color:var(--ac)}.card,nav a,.btn{color:var(--fg)}nav a{color:var(--mut)}nav a[aria-current]{color:var(--ac)}
+h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.card{background:linear-gradient(160deg,rgba(196,92,255,.09),transparent 45%),var(--card)}
+.card:hover{border-color:var(--ac);box-shadow:var(--sh)}
+.btn.pri{background:linear-gradient(135deg,#c45cff,#8b2fd0);border-color:#c45cff;color:#fff}
+.ib:not(:has(.ai)){border-color:#c45cff}.ib:not(:has(.ai)) .i,#l .ib.sm:not(:has(.ai)){color:#c45cff}
