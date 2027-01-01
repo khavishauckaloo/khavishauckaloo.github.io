@@ -381,6 +381,49 @@
         ".github/app/palette.png",
         ".github/app/properties.png"
       ]
+    },
+    {
+      "repo": "xorez-store",
+      "name": "Xorez Store",
+      "tagline": "My apps, one place.",
+      "description": "Installing my apps should not mean hunting for the right file on a release page.\n\nXorez Store lists everything I have made, installs what runs on your device and\ntells you when there is a newer version. It reads the same list as my website, so\na new project shows up by itself.\n\nMade for Linux, and tested on Ubuntu. It also runs on Windows and Android.\n\nPart of Xorez. Built by Khavish Auckaloo.",
+      "tags": [
+        "Rust",
+        "Tauri",
+        "Java"
+      ],
+      "category": "Apps",
+      "type": "Productivity",
+      "symbol": "layout",
+      "install_notes": "Linux: sudo apt install ./xorez-store_amd64.deb. Windows: run the setup file. Android: open the .apk and allow the install.",
+      "downloads": [
+        {
+          "platform": "Linux",
+          "url": "https://github.com/khavishauckaloo/xorez-store/releases/latest/download/xorez-store_amd64.deb",
+          "keep_updated": false
+        },
+        {
+          "platform": "Windows",
+          "url": "https://github.com/khavishauckaloo/xorez-store/releases/latest/download/XorezStore-setup.exe",
+          "keep_updated": false
+        },
+        {
+          "platform": "Android",
+          "url": "https://github.com/khavishauckaloo/xorez-store/releases/latest/download/xorez-store.apk",
+          "keep_updated": false
+        }
+      ],
+      "icon": ".github/icon.png",
+      "screenshots": [
+        ".github/app/discover.png",
+        ".github/app/app.png",
+        ".github/app/filters.png",
+        ".github/app/updates.png",
+        ".github/app/library.png",
+        ".github/app/notifications.png",
+        ".github/app/settings.png",
+        ".github/app/phone.png"
+      ]
     }
   ]
 }
