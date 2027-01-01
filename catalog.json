@@ -240,7 +240,7 @@
       "category": "Apps",
       "type": "Privacy",
       "symbol": "eye-off",
-      "install_notes": "The Android app is on the same release page.",
+      "install_notes": "The .apk is the optional Android app.",
       "downloads": [
         {
           "platform": "Linux",
@@ -250,6 +250,11 @@
         {
           "platform": "Windows",
           "url": "https://github.com/khavishauckaloo/nosysnooper/releases/download/v1.0.0/NosySnooper-1.0.0-setup.exe",
+          "keep_updated": true
+        },
+        {
+          "platform": "Android",
+          "url": "https://github.com/khavishauckaloo/nosysnooper/releases/download/v1.0.0/nosysnooper.apk",
           "keep_updated": true
         }
       ],
