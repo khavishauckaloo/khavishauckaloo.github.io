@@ -32,12 +32,12 @@
       "category": "Apps",
       "type": "Productivity",
       "symbol": "clipboard",
-      "install_notes": "",
+      "install_notes": "Linux: sudo apt install ./tuckbox_*_all.deb",
       "downloads": [
         {
           "platform": "Linux",
-          "url": "https://github.com/khavishauckaloo/tuckbox/releases/latest",
-          "keep_updated": false
+          "url": "https://github.com/khavishauckaloo/tuckbox/releases/download/v1.0.1/tuckbox_1.0.1_all.deb",
+          "keep_updated": true
         }
       ],
       "icon": ".github/icon.png",
@@ -60,11 +60,11 @@
       "category": "Apps",
       "type": "Media",
       "symbol": "camera",
-      "install_notes": "",
+      "install_notes": "Linux: sudo apt install ./camaloop_all.deb",
       "downloads": [
         {
           "platform": "Linux",
-          "url": "https://github.com/khavishauckaloo/camaloop/releases/latest",
+          "url": "https://github.com/khavishauckaloo/camaloop/releases/latest/download/camaloop_all.deb",
           "keep_updated": false
         }
       ],
@@ -93,12 +93,12 @@
       "category": "Scripts",
       "type": "Developer tools",
       "symbol": "terminal",
-      "install_notes": "Install with: pipx install venvyard\n\nTo use --activate, add the shell line shown in the README.",
+      "install_notes": "Linux: sudo apt install ./venvyard_all.deb, or pipx install venvyard. For --activate, add the shell line in the README.",
       "downloads": [
         {
           "platform": "Linux",
-          "url": "https://github.com/khavishauckaloo/venvyard/releases/latest",
-          "keep_updated": true
+          "url": "https://github.com/khavishauckaloo/venvyard/releases/latest/download/venvyard_all.deb",
+          "keep_updated": false
         }
       ],
       "icon": "",
@@ -124,12 +124,17 @@
       "category": "Scripts",
       "type": "Encryption",
       "symbol": "terminal",
-      "install_notes": "Install with: pip install stegtexthider",
+      "install_notes": "Linux: sudo apt install ./stegtexthider_all.deb, or pip install stegtexthider. Android: open the .apk and allow the install.",
       "downloads": [
         {
           "platform": "Linux",
-          "url": "https://github.com/khavishauckaloo/stegtexthider/releases/download/v0.3.1/stegtexthider-0.3.1.tar.gz",
-          "keep_updated": true
+          "url": "https://github.com/khavishauckaloo/stegtexthider/releases/latest/download/stegtexthider_all.deb",
+          "keep_updated": false
+        },
+        {
+          "platform": "Android",
+          "url": "https://github.com/khavishauckaloo/stegtexthider/releases/latest/download/stegtexthider.apk",
+          "keep_updated": false
         }
       ],
       "icon": "",
@@ -152,8 +157,14 @@
       "category": "Apps",
       "type": "Automation",
       "symbol": "layout",
-      "install_notes": "Built for my own website. The source is on GitHub.",
-      "downloads": [],
+      "install_notes": "Linux: sudo apt install ./pagesmith_all.deb",
+      "downloads": [
+        {
+          "platform": "Linux",
+          "url": "https://github.com/khavishauckaloo/pagesmith/releases/latest/download/pagesmith_all.deb",
+          "keep_updated": false
+        }
+      ],
       "icon": ".github/icon.png",
       "screenshots": [
         ".github/app/projects.png",
@@ -213,7 +224,7 @@
       "category": "Scripts",
       "type": "Developer tools",
       "symbol": "terminal",
-      "install_notes": "",
+      "install_notes": "Linux: sudo apt install ./rebootlens_*_all.deb",
       "downloads": [
         {
           "platform": "Linux",
